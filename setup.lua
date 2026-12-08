@@ -1,0 +1,19 @@
+--INSERT THIS SCRIPT IN SERVERSCRIPTSERVICE--
+
+BadgeID = 0 	--INSERT BADGE ID
+TimeNo = 0.1	--WHEN TO GIVE BADGE AFTER PLAYER JOINED (Don't Change)
+
+--DO NOT CHANGE
+game.Players.PlayerAdded:connect(function(p)
+	wait(TimeNo)
+	b = game:GetService("BadgeService")
+	b:AwardBadge(p.userId,BadgeID)
+end)
+
+--[[
+
+	SCRIPT CREATED BY OSHYDEV (Twitter and Roblox).
+	THIS SCRIPT WILL GIVE PLAYER BADGE FOR JOINING THE GAME.
+	MAKE SURE TO INSERT THIS SCRIPT IN "ServerScriptService".
+
+]]
